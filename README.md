@@ -11,6 +11,6 @@ What I care about building:
 
 ## Projects
 - **Client Growth Pages** (coming soon): a page generator that turns a small business's weekly ads, tasks and questions into a private mobile page.
-- **Procedure Prep Assistant** (coming soon): a demo assistant that walks a patient through what to expect before a heart procedure, built from evidence-based prep instructions.
+- **[Procedure Prep Assistant](https://github.com/davidspriggs-rn/procedure-prep-assistant)** ([live demo](https://davidspriggs-rn.github.io/procedure-prep-assistant/)): a plain-language guide for 12 common heart procedures (before, day of, after, when to call), with 163 automated safety checks that keep it to what to expect and what to do, never medical advice.
 
 Website: spriggsstudio.com
