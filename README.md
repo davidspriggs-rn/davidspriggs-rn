@@ -11,7 +11,7 @@ What I care about building:
 
 ## Projects
 - **Client Growth Pages** (coming soon): a page generator that turns a small business's weekly ads, tasks and questions into a private mobile page.
-- **[Procedure Prep Assistant](https://github.com/davidspriggs-rn/procedure-prep-assistant)** ([live demo](https://davidspriggs-rn.github.io/procedure-prep-assistant/)): a plain-language guide for 12 common heart procedures (before, day of, after, when to call), with 163 automated safety checks that keep it to what to expect and what to do, never medical advice.
+- **[Procedure Prep Assistant](https://github.com/davidspriggs-rn/procedure-prep-assistant)** ([live demo](https://davidspriggs-rn.github.io/procedure-prep-assistant/)): a plain-language guide for 12 common heart procedures (before, day of, after, when to call), with 172 automated safety checks that keep it to what to expect and what to do, never medical advice.
 - **[Going Home Guide](https://github.com/davidspriggs-rn/going-home-guide)** ([live demo](https://davidspriggs-rn.github.io/going-home-guide/)): what to do after 9 heart procedures, day by day, with a color-coded site check (normal, call your care team, call 911) and a printable before-and-after checklist for any procedure. Every line sourced; automated safety checks.
 
 Website: spriggsstudio.com
